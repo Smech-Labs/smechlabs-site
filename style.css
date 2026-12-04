@@ -364,3 +364,29 @@ main > section {
 .feature-card p {
   margin-bottom: 1.25rem;
 }
+
+/* ---------- contact page ---------- */
+
+.contact-page {
+  text-align: center;
+}
+
+.contact-page > p {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.contact-mail {
+  color: var(--accent-blue);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact-mail:hover,
+.contact-mail:focus {
+  color: var(--accent);
+}
+
+.nav a[aria-current="page"] {
+  color: var(--text);
+}
