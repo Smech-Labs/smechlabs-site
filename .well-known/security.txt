@@ -1,0 +1,5 @@
+Contact: mailto:smechlabs@smechlabs.org
+Contact: mailto:smechlabs@proton.me
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://smechlabs.org/.well-known/security.txt
