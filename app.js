@@ -1,4 +1,4 @@
-// Smech Labs site behavior -- hand-authored vanilla JS, no frameworks.
+// Smech Labs site behavior -- vanilla JS, no frameworks.
 
 (function () {
   "use strict";
